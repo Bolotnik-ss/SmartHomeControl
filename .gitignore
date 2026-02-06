@@ -1,0 +1,42 @@
+# Объекты C++ и библиотеки
+*.slo
+*.lo
+*.o
+*.obj
+*.a
+*.lib
+*.so
+*.so.*
+*.dll
+*.exp
+*.ilk
+*.pdb
+*.idb
+
+# Файлы Qt Creator
+.qtcreator/
+*.user
+*.user.*
+*.mode.*
+*.sts
+*.[jJ][oO][bB]
+*.bak
+*.swp
+*.[pP][rR][oO].user*
+
+# Файлы, генерируемые Qt
+moc_*.cpp
+moc_*.h
+qrc_*.cpp
+ui_*.h
+Makefile*
+*-build-*
+build/
+build-*/
+
+# Исполняемые файлы
+debug/
+release/
+*.exe
+*.app
+SmartHomeControl
